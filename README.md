@@ -1,4 +1,4 @@
-Visitor Management System
+    VISITOR MANAGEMENT SYSTEM
 Overview
 The Visitor Management System is a Java-based console application designed to manage visitor records for an organization. It allows users to register visitors, check them out, generate visitor passes, and view all visitor records. The system stores visitor data in a file and logs actions for auditing purposes.
 
